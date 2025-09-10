@@ -1,7 +1,7 @@
 import urllib.request
 import json
 
-# Hacker-style banner for Qoyifex
+
 banner = r"""
    ________   ___   __   __   ___   __  __  _____  __  __
   / __  /  / _ \ |  \ /  | / _ \ |  \/  ||_   _||  \/  |
@@ -9,7 +9,7 @@ banner = r"""
   \___/    \___/ |_| \_/  \___/ |_|  |_|  |_|  |_|  |_|
   
                 Qoyifex - Discord Token Checker
-                Hacker Edition - For Testing Only
+                For Testing Only
 """
 
 print(banner)
